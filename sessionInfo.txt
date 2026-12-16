@@ -1,0 +1,9 @@
+# Paste the output of sessionInfo() from the R session that ran
+# limma, sva/ComBat, WGCNA and GSVA here before archiving the repository.
+#
+# Expected, from environment.yml:
+#   R 4.3.3
+#   limma 3.58.1
+#   sva 3.50.0
+#   GSVA 1.50.0
+#   WGCNA 1.72

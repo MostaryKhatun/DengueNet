@@ -1,0 +1,44 @@
+HOW TO CITE
+===========
+
+Article
+-------
+[AUTHORS], "DengueNet: An Integrated Bioinformatics, Two-Step Feature Selection and Wide-and-Deep Learning Framework for Host Biomarker Discovery and Drug Target Identification in Dengue Infection," IEEE Access, vol. XX, pp. XXXX-XXXX, 2026,
+doi: 10.1109/ACCESS.XXXX.XXXXXXX.
+
+BibTeX
+------
+@article{denguenet2026,
+  author  = {AUTHORS},
+  title   = {{DengueNet}: An Integrated Bioinformatics, Two-Step Feature
+             Selection and Wide-and-Deep Learning Framework for Host Biomarker
+             Discovery and Drug Target Identification in Dengue Infection},
+  journal = {IEEE Access},
+  year    = {2026},
+  volume  = {XX},
+  pages   = {XXXX--XXXX},
+  doi     = {10.1109/ACCESS.XXXX.XXXXXXX}
+}
+
+Software and data
+-----------------
+[AUTHORS], "DengueNet: code, data and results," Zenodo, 2026,
+doi: 10.5281/zenodo.XXXXXXX.
+
+@software{denguenet_code_2026,
+  author    = {AUTHORS},
+  title     = {{DengueNet}: code, data and results},
+  year      = {2026},
+  publisher = {Zenodo},
+  version   = {1.0.0},
+  doi       = {10.5281/zenodo.XXXXXXX},
+  url       = {https://github.com/USERNAME/DengueNet}
+}
+
+Please also cite the primary data
+---------------------------------
+Training cohorts  : GSE18090, GSE25001, GSE28405, GSE28991, GSE51808, GSE84331
+Withheld cohorts  : GSE43777, GSE96656, GSE157240, GSE38246, GSE40628
+
+and the tools used: limma, sva/ComBat, SHAP, PyTorch, WGCNA, GSVA, STRING,
+Enrichr, AutoDock Vina, OpenMM, PLIP.
