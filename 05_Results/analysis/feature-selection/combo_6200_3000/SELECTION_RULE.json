@@ -1,0 +1,16 @@
+{
+  "decided_before_results": true,
+  "pool": 6200,
+  "final_k": 3000,
+  "round1_candidates": [
+    "ANOVA",
+    "ReliefF",
+    "MiG"
+  ],
+  "round2_candidates": [
+    "LASSO",
+    "SHAP"
+  ],
+  "rule": "highest CV MCC with WideDeep; tie -> higher Jaccard stability",
+  "report_all_combinations": true
+}
