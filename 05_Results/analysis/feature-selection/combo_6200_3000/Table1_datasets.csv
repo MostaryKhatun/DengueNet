@@ -1,0 +1,9 @@
+GSE ID,Platform,Tissue,Role,Total,Control,Dengue,Control type,Repeated samples per patient
+GSE18090,GPL570,PBMC,Training,26,8,18,Non-dengue febrile,No
+GSE51808,GPL13158,Whole blood,Training,37,9,28,Healthy,No
+GSE84331,GPL570,CD8+ T cells,Training,12,5,7,Healthy,No
+GSE25001,GPL6104,Whole blood,Training,209,34,175,Follow-up (convalescent),Yes
+GSE28405,GPL2700,Whole blood,Training,119,26,93,Non-dengue febrile,Yes
+GSE28991,GPL10558,Whole blood,Training,33,11,22,Convalescent (15-25 days),Yes
+Training total,,,,436,93,343,,
+GSE43777,GPL570,PBMC,External test,101,24,77,Convalescent,Yes
