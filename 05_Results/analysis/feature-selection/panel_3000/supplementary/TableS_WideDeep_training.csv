@@ -1,0 +1,9 @@
+Setting,Value
+Loss,Class-weighted BCE + 0.5 × class-weighted hinge
+Class weight,pos_weight = n_control / n_dengue
+Optimizer,"AdamW, learning rate 1e-3"
+Weight decay,1e-2 (none on gate α)
+Epochs / batch size,60 / 16
+Dropout,"input 0.2, attention 0.2, hidden 0.5"
+Input features,3000 genes selected by ANOVA → SHAP within each training split
+Hyperparameters,fixed a priori; identical across all validation settings

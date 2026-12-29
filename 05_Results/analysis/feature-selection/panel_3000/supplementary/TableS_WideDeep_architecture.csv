@@ -1,0 +1,13 @@
+Path,Layer,Operation,Output shape,Activation / regularization,Parameters
+Input,Input,"ComBat-corrected, z-scored genes",B × 3000,-,0
+Wide,Linear,3000 → 1  (w·x + b),B × 1,-,"3,001"
+Deep,Attention layer 1,Linear 3000 → 64,B × 64,"Tanh, dropout 0.2","192,064"
+Deep,Attention layer 2,Linear 64 → 3000,B × 3000,Softmax over genes,"195,000"
+Deep,Weighted input,x̃ = x ⊙ a · 3000,B × 3000,Input dropout 0.2,0
+Deep,MLP hidden 1,Linear 3000 → 128,B × 128,"BatchNorm, ReLU, dropout 0.5","384,384"
+Deep,MLP hidden 2,Linear 128 → 32,B × 32,"BatchNorm, ReLU, dropout 0.5","4,192"
+Deep,MLP output,Linear 32 → 1  (f_deep),B × 1,-,33
+Deep,Gate α,"Learnable scalar, initialized at 0",1,No weight decay,1
+Output,Combine,logit = f_wide + α · f_deep,B × 1,-,0
+Output,Sigmoid,P(dengue) = σ(logit),B × 1,Decision threshold 0.5,0
+Total,,,,,"778,675"

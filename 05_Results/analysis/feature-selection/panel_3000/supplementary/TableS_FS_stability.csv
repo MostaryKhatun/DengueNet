@@ -1,0 +1,9 @@
+Feature Selection,mean pairwise Jaccard (CV folds)
+ANOVA,0.823
+mRMR,0.48
+ReliefF,0.73
+SVM-RFE,0.516
+LASSO,0.816
+Extra Trees,0.357
+MiG-SHAP,0.483
+ANOVA-SHAP,0.748

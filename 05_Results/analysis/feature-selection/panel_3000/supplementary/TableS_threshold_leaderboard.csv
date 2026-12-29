@@ -1,0 +1,8 @@
+Model,CV MCC (Youden),Wilcoxon p vs top
+WideDeep,0.863,-
+MLP,0.818,0.2031
+SVM,0.814,0.1094
+AttMLP,0.81,0.0156
+LR,0.806,0.0371
+XGBoost,0.771,0.0098
+RF,0.763,0.0098
