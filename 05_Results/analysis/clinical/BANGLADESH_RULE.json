@@ -1,0 +1,17 @@
+{
+  "written": "2026-11-08 08:46",
+  "note": "Hypothesised directions taken from the transcriptomic deconvolution (combined z), written after a data-quality inspection that displayed group summaries.",
+  "hypotheses": {
+    "Platelets": "down",
+    "Neutrophils": "down",
+    "Monocytes": "down",
+    "Eosinophils": "down",
+    "Lymphocytes": "exploratory",
+    "WBC": "clinical context (down)"
+  },
+  "qc_dhaka": "exclude PLT<1 (x10^3/uL), WBC<=0.5, HCT<15, RBC>10, Neut%+Lymph%>100.5",
+  "qc_jamalpur": "exclude rows with neut+lymph+mono+eos > 102% or PCT > 1; dataset flagged for implausible distributions (no platelet < 50,000; differential sums up to 114%)",
+  "primary": "Dhaka dataset; Mann-Whitney, Cliff's delta, BH-FDR; age/sex-adjusted logistic regression",
+  "sensitivity": "adults (age >= 15)",
+  "commitment": "all variables and both datasets reported"
+}
