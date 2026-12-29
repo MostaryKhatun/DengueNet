@@ -1,9 +1,58 @@
-# Paste the output of sessionInfo() from the R session that ran
-# limma, sva/ComBat, WGCNA and GSVA here before archiving the repository.
-#
-# Expected, from environment.yml:
-#   R 4.3.3
-#   limma 3.58.1
-#   sva 3.50.0
-#   GSVA 1.50.0
-#   WGCNA 1.72
+DengueNet - R session
+=====================
+
+Almost the whole analysis runs in Python; the notebooks and their packages are in
+02_Analysis-Scripts/ and requirements.txt. R was used for one step only.
+
+What R produced
+---------------
+The Gene Ontology bar and dot plots of the 38 core genes, written as six files in
+one session on 12 November 2026, 17:59 to 18:00 (UTC+06):
+
+  05_Results/analysis/enrichment/enrichr_exports/Dotplot_GO_BP.pdf   17:59:40
+  05_Results/analysis/enrichment/enrichr_exports/Barplot_GO_BP.pdf   17:59:42
+  05_Results/analysis/enrichment/enrichr_exports/Dotplot_GO_CC.pdf   18:00:02
+  05_Results/analysis/enrichment/enrichr_exports/Barplot_GO_CC.pdf   18:00:04
+  05_Results/analysis/enrichment/enrichr_exports/Dotplot_GO_MF.pdf   18:00:28
+  05_Results/analysis/enrichment/enrichr_exports/Barplot_GO_MF.pdf   18:00:30
+
+These are panels C, D and E of Figure 12 and the three panels of Figure S6. The
+PNG versions beside them are the same plots.
+
+R version
+---------
+R 4.5.3, recorded in the Producer field of all six PDFs. Device: the base pdf()
+device at 576 x 522 pt (8 x 7.25 in), fonts Helvetica and Helvetica-Bold.
+
+Packages
+--------
+The plots are clusterProfiler enrichment results drawn through enrichplot and
+ggplot2, with org.Hs.eg.db for the gene identifier mapping. The PDFs carry no
+package versions, so the exact versions have to come from the machine that ran
+them. In that R session, run
+
+  sessionInfo()
+
+and paste its output below this line, replacing this paragraph.
+
+
+Steps that are often done in R but were done in Python here
+-----------------------------------------------------------
+  batch correction      inmoose.pycombat.pycombat_norm, the Python port of
+                        ComBat, not the sva package
+  single-sample GSEA    gseapy, not GSVA
+  co-expression network  the WGCNA procedure reimplemented with dynamicTreeCut,
+                        not the WGCNA package
+  pathway enrichment    Enrichr through gseapy; the exported tables are in
+                        05_Results/analysis/enrichment/
+
+Cite the package that was actually used for each of these, alongside the paper
+that introduced the method.
+
+
+Everything else
+---------------
+All other figures in this repository were drawn with Matplotlib 3.10.0, which is
+recorded in the Producer field of their PDF versions. The transcription-factor
+and miRNA network figure was exported from the network tool as a PDF rather than
+drawn in code.
