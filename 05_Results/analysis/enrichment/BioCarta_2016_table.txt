@@ -1,0 +1,12 @@
+Term	Overlap	P-value	Adjusted P-value	Old P-value	Old Adjusted P-value	Odds Ratio	Combined Score	Genes
+CBL mediated ligand-induced downregulation of EGF receptors Homo sapiens h cblPathway	1/8	0.015101798500668919	0.04710370241785533	0	0	77.04633204633204	323.0507581480842	CBL
+Apoptotic DNA fragmentation and tissue homeostasis Homo sapiens h DNAfragmentPathway	1/11	0.020707551273270317	0.04710370241785533	0	0	53.924324324324324	209.07845583696505	GZMB
+Granzyme A mediated Apoptosis Pathway Homo sapiens h setPathway	1/12	0.02256922338610946	0.04710370241785533	0	0	49.01965601965602	185.84175607013447	GZMB
+Hemoglobin's Chaperone Homo sapiens h ahspPathway	1/13	0.024427449699506693	0.04710370241785533	0	0	44.932432432432435	166.7913365695687	ALAS2
+Estrogen-responsive protein Efp controls cell cycle and breast tumors growth Homo sapiens h EfpPathway	1/15	0.028133589600523087	0.04710370241785533	0	0	38.50965250965251	137.5099227922053	CCNB2
+Downregulated of MTA-3 in ER-negative Breast Tumors Homo sapiens h mta3Pathway	1/20	0.03733906887382628	0.04710370241785533	0	0	28.36842105263158	93.26728562261795	MTA3
+Sprouty regulation of tyrosine kinase signals Homo sapiens h spryPathway	1/20	0.03733906887382628	0.04710370241785533	0	0	28.36842105263158	93.26728562261795	CBL
+Lissencephaly gene (LIS1) in neuronal migration and development Homo sapiens h Lis1Pathway	1/20	0.03733906887382628	0.04710370241785533	0	0	28.36842105263158	93.26728562261795	LRP8
+Ras-Independent pathway in NK cell-mediated cytotoxicity Homo sapiens h nkcellsPathway	1/22	0.04099744119754651	0.04710370241785533	0	0	25.664092664092664	81.97741568726948	FCGR3A
+Caspase Cascade in Apoptosis Homo sapiens h caspasePathway	1/23	0.04282154765259575	0.04710370241785533	0	0	24.496314496314497	77.18087743724719	GZMB
+IL-2 Receptor Beta Chain in T cell Activation Homo sapiens h il2rbPathway	1/49	0.08908012117667435	0.08908012117667435	0	0	11.212837837837839	27.115098358704657	CBL
