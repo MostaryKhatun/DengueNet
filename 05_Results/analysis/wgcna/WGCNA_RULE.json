@@ -1,0 +1,12 @@
+{
+  "written": "2026-11-08 10:14",
+  "data": "ComBat-corrected training data (6 cohorts), dengue protected; all common genes",
+  "network": "signed; Pearson; TOM dissimilarity; average linkage",
+  "power": "smallest power with signed R^2 >= 0.80, else max R^2",
+  "modules": "cutreeHybrid deepSplit=2, minClusterSize=30; merge eigengenes r > 0.75",
+  "key_module": "highest |r| eigengene vs dengue; also most positive and most negative",
+  "module_hub": "|kME| >= 0.8 and |GS| >= 0.2",
+  "external": "kME-signed mean within-cohort z-score in GSE43777; AUC, bootstrap CI",
+  "commitment": "all modules reported",
+  "deviation": "PAM stage disabled (pamStage=False) because of a bug in the Python dynamicTreeCut package; unassigned genes remain in the grey module"
+}
