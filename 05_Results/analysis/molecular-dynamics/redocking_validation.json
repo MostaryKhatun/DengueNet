@@ -1,0 +1,9 @@
+{
+  "target": "CDC7",
+  "ligand": "ADP (co-crystal of 6YA7)",
+  "criterion": "RMSD < 2.0 A for the top-ranked pose",
+  "top_pose_vina": -8.225,
+  "top_pose_rmsd": 1.11,
+  "best_rmsd_any_pose": 1.11,
+  "passed": true
+}

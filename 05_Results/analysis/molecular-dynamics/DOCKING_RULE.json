@@ -1,0 +1,37 @@
+{
+  "written": "2026-11-14 18:21",
+  "targets": {
+    "CDC7": {
+      "tier": "primary",
+      "structure": "PDB 6YA7 (1.67 A, ADP bound)",
+      "site": "ATP-binding pocket, box centred on the co-crystal ADP",
+      "validation": "re-docking of ADP; success defined in advance as RMSD < 2.0 A"
+    },
+    "CDKN3": {
+      "tier": "secondary",
+      "structure": "CDKN3 chain of PDB 1FQ1 (3.0 A) or AlphaFold",
+      "site": "phosphatase active site (CX5R motif around Cys140)",
+      "validation": "none possible; no ligand-bound structure exists"
+    },
+    "CCNB2": {
+      "tier": "exploratory",
+      "structure": "AlphaFold model (no experimental structure)",
+      "site": "cyclin substrate-recruitment groove",
+      "validation": "none possible"
+    },
+    "POLE2": {
+      "tier": "exploratory",
+      "structure": "POLE2 chain of PDB 7PLO (cryo-EM 2.8 A) or AlphaFold",
+      "site": "largest predicted pocket at the POLE-interaction surface",
+      "validation": "none possible"
+    }
+  },
+  "pocket_detection": "for targets without a bound ligand, the box is centred on the catalytic residue where one is defined (CDKN3) and otherwise on the largest cavity found by fpocket; box size 24 x 24 x 24 A",
+  "software": "AutoDock Vina; receptor and ligands prepared with Open Babel and Meeko; screening at exhaustiveness 8, final poses at exhaustiveness 32 with 3 seeds",
+  "library": "2,229 approved drugs (ChEMBL max_phase 4) after a drug-like property filter; positive controls: 15 CDC7 inhibitors from ChEMBL with measured IC50/Ki; negative controls: 50 property-matched decoys",
+  "note_on_chembl_ccnb2": "compounds listed in ChEMBL under CCNB2 act on CDK-cyclin complexes through the CDK subunit and are not used as CCNB2 controls",
+  "readouts": "Vina binding energy (kcal/mol) and ligand efficiency (energy / heavy atoms); no score threshold is set in advance; compounds are ranked by both",
+  "molecular_dynamics": "the best-scoring complex of each target is simulated, together with the CDC7-ADP complex as a reference; [confirm length, e.g. 50 ns] with RMSD, RMSF, radius of gyration, hydrogen bonds and MM-PBSA/GBSA",
+  "reporting": "the re-docking RMSD for CDC7, the full score distributions of decoys and known inhibitors, and the top compounds for every target are reported whatever the values; results for CDKN3, CCNB2 and POLE2 are labelled as not validated by re-docking and are described as exploratory",
+  "interpretation": "docking and simulation are hypothesis-generating; no claim of therapeutic activity in dengue is made"
+}

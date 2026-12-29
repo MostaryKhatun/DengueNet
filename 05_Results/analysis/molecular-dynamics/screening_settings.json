@@ -1,0 +1,15 @@
+{
+  "n_approved_drugs": 60,
+  "sampling_seed": 42,
+  "exhaustiveness": 2,
+  "box_size": 18.0,
+  "max_rotatable_bonds": 10,
+  "cpu": 2,
+  "targets": [
+    "CDC7",
+    "CDKN3",
+    "CCNB2",
+    "POLE2"
+  ],
+  "n_docked": 142
+}

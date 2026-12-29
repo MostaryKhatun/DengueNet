@@ -1,0 +1,5 @@
+Target,Tier,Failed dockings excluded,Known inhibitors,Approved drugs,Decoys,"Inhibitors vs decoys, p"
+CDC7,primary,1,-8.90 (n=26),-7.50 (n=84),-7.50 (n=31),6.3e-06
+CDKN3,secondary,6,-5.77 (n=27),-5.50 (n=81),-5.28 (n=27),1.0e-02
+CCNB2,exploratory,0,-7.22 (n=27),-6.09 (n=84),-6.03 (n=31),1.9e-05
+POLE2,exploratory,0,-7.31 (n=27),-6.65 (n=83),-6.03 (n=31),4.8e-04

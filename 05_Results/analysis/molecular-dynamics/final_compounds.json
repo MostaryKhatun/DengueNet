@@ -1,0 +1,23 @@
+{
+  "top5": [
+    "VIBEGRON",
+    "BELUMOSUDIL",
+    "TOVORAFENIB",
+    "ILOPERIDONE",
+    "LINZAGOLIX"
+  ],
+  "top5_chembl": [
+    "CHEMBL2107826",
+    "CHEMBL2005186",
+    "CHEMBL3348923",
+    "CHEMBL14376",
+    "CHEMBL3668014"
+  ],
+  "reference": NaN,
+  "exhaustiveness": 16,
+  "seeds": [
+    42,
+    7,
+    2026
+  ]
+}
