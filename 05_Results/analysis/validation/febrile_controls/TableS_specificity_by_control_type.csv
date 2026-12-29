@@ -1,0 +1,9 @@
+Setting,Group,n,Correct,Specificity (%),95% CI
+CV (out-of-fold),Healthy controls (all),47,43,91.5,80.1-96.6
+CV (out-of-fold),Febrile controls (all),27,20,74.1,55.3-86.8
+CV (out-of-fold),"Febrile controls, GSE18090",6,3,50.0,18.8-81.2
+CV (out-of-fold),"Febrile controls, GSE28405",21,17,81.0,60.0-92.3
+LOSO (study unseen),Healthy controls (all),59,51,86.4,75.5-93.0
+LOSO (study unseen),Febrile controls (all),34,16,47.1,31.5-63.3
+LOSO (study unseen),"Febrile controls, GSE18090",8,4,50.0,21.5-78.5
+LOSO (study unseen),"Febrile controls, GSE28405",26,12,46.2,28.8-64.5

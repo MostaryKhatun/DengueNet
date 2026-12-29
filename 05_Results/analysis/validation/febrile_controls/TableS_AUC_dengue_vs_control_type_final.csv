@@ -1,0 +1,5 @@
+Comparison,n dengue,n control,AUC (%),95% CI
+All dengue vs febrile controls,274,27,97.84,95.91-99.34
+All dengue vs non-febrile controls,274,47,97.55,94.01-99.88
+Within GSE18090: dengue vs febrile controls,14,6,90.48,73.62-100.00
+Within GSE28405: dengue vs febrile controls,74,21,97.62,94.27-99.78
