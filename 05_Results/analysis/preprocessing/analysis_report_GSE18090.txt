@@ -1,0 +1,29 @@
+
+CSV File Analysis Report
+------------------------
+
+Number of Columns: 30
+Number of Rows: 54675
+
+Column Names:
+ID_REF, adj.P.Val, P.Value, Gene.symbol, GSM452235, GSM452236, GSM452237, GSM452238, GSM452239, GSM452240, GSM452241, GSM452242, GSM452243, GSM452244, GSM452245, GSM452246, GSM452247, GSM452248, GSM452249, GSM452250, GSM452251, GSM452252, GSM452253, GSM452254, GSM452255, GSM452256, GSM452257, GSM452258, GSM452259, GSM452260
+
+Selected Column: P.Value
+
+Statistics for P.Value:
+- Mean: 0.40763450387111116
+- Median: 0.363
+- Mode: 0.215
+- Standard Deviation: 0.302242210973641
+- Minimum: 2.83e-07
+- Maximum: 1.0
+
+Filtering Data:
+- Threshold: 1.01
+- Rows after filtering: 54675
+
+Blank Rows:
+- Number of Rows with Blanks: 9557
+- Total Rows after removing blank rows: 45118
+
+Cleaned Filtered Data saved to: filtered_data_GSE18090.csv
