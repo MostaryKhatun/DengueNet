@@ -1,0 +1,22 @@
+{
+  "system": "CCNB2 + belumosudil",
+  "receptor": "CCNB2",
+  "ligand_smiles": "CC(C)NC(=O)COc1cccc(-c2nc(Nc3ccc4[nH]ncc4c3)c3ccccc3n2)c1",
+  "pose_source": "CHEMBL2005186",
+  "atoms": 246742,
+  "stored_atoms": 6514,
+  "ns": 10,
+  "timestep_fs": 4,
+  "hydrogen_mass_amu": 3,
+  "cutoff_nm": 0.9,
+  "padding_nm": 0.6,
+  "platform": "OpenCL",
+  "frames": 500,
+  "frame_interval_ps": 20.0,
+  "equilibration": "0.5/20/100K, 1/30/200K, 2/50/310K, 4/150/310K",
+  "temperature_K": 310,
+  "pressure_bar": 1,
+  "forcefield": "ff14SB + GAFF2 + TIP3P, 0.15 M NaCl",
+  "start_min_distance_A": 1.49,
+  "minutes": 557.9
+}

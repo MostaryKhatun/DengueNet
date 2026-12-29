@@ -1,0 +1,21 @@
+{
+  "system": "CDC7 + belumosudil",
+  "receptor": "CDC7",
+  "ligand_smiles": "CC(C)NC(=O)COc1cccc(-c2nc(Nc3ccc4[nH]ncc4c3)c3ccccc3n2)c1",
+  "pose_source": "CHEMBL2005186",
+  "atoms": 69089,
+  "ns": 10,
+  "timestep_fs": 4,
+  "hydrogen_mass_amu": 3,
+  "cutoff_nm": 0.9,
+  "padding_nm": 0.7,
+  "platform": "OpenCL",
+  "frames": 500,
+  "frame_interval_ps": 20.0,
+  "equilibration": "0.5 fs/20 ps/100 K, 1 fs/30 ps/200 K, 2 fs/50 ps/310 K, 4 fs/150 ps/310 K",
+  "temperature_K": 310,
+  "pressure_bar": 1,
+  "forcefield": "ff14SB + GAFF2 + TIP3P, 0.15 M NaCl",
+  "start_min_distance_A": 1.65,
+  "minutes": 130.5
+}
