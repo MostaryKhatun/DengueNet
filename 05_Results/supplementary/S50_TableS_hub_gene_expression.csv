@@ -1,0 +1,9 @@
+Gene,Setting,Dengue mean z,Control mean z,Mann-Whitney p
+CCNB2,Training,0.21,-0.79,6.72e-20
+CCNB2,External GSE43777,0.34,-1.1,6.45e-09
+POLE2,Training,0.21,-0.78,1.91e-21
+POLE2,External GSE43777,0.33,-1.05,6.15e-09
+CDC7,Training,0.14,-0.53,3.52e-09
+CDC7,External GSE43777,0.24,-0.78,7.46e-06
+CDKN3,Training,0.18,-0.66,2.13e-15
+CDKN3,External GSE43777,0.32,-1.01,1.05e-07

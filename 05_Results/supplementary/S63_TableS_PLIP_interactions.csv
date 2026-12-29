@@ -1,0 +1,5 @@
+Target,Ligand,Hydrophobic,Hydrogen bond,π-stacking,Salt bridge,Water bridge,Halogen bond,π-cation,Total contacts,Residues shown,Residues
+CCNB2,belumosudil,7,3,0,0,0,0,0,10,6,"ILE30, THR33, VAL34, GLN175, LYS179, ASN366"
+CDC7,belumosudil,11,1,0,0,0,0,0,12,11,"ILE64, VAL72, ALA88, LEU137, GLU140, PHE142, ILE145, TYR157, PRO180, LEU184, TYR185"
+CDKN3,belumosudil,7,3,2,0,0,0,0,12,6,"LYS54, VAL56, TYR141, LEU144, ARG146, THR182"
+POLE2,vibegron,9,1,0,0,0,0,0,10,7,"PRO95, ARG96, PHE97, PRO108, LEU110, PRO117, ASN259"

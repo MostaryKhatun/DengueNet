@@ -1,0 +1,6 @@
+Validation,Cohort,Controls,n (control/dengue),Panel coverage,"Model AUC (%, 95% CI)",Model MCC,Sensitivity (%),Specificity (%),Hub genes measured,AUC CCNB2,AUC POLE2,AUC CDC7,AUC CDKN3,"Hub score AUC (%, 95% CI)",blue module AUC,blue genes,red module AUC,red genes
+Validation 2,GSE96656,healthy,9 / 31,87%,100.0 (100.0-100.0),1.0,100.0,100.0,4/4,71.0,88.2,77.1,73.1,81.0 (65.2-93.5),75.3,378/413,76.7,193/247
+Validation 3,GSE38246,healthy,8 / 105,27%,not applied (coverage < 70%),,,,2/4,86.5,,,78.8,82.3 (73.2-90.0),73.1,165/413,64.8,48/247
+Validation 4,GSE157240,healthy,13 / 14,95%,89.6 (74.2-100.0),0.642,92.9,69.2,4/4,85.7,84.1,30.2,70.3,65.9 (42.8-87.4),37.9,388/413,88.5,223/247
+Validation 4b,GSE157240b,other viral infections,115 / 14,95%,73.7 (57.4-88.7),0.086,92.9,17.4,4/4,66.5,76.3,50.8,59.1,66.6 (51.2-80.5),62.8,388/413,79.7,223/247
+Validation 5,GSE279208,healthy,10 / 16,97%,100.0 (100.0-100.0),0.843,100.0,80.0,4/4,98.8,93.8,88.1,96.9,93.8 (81.9-100.0),88.1,404/413,85.6,234/247

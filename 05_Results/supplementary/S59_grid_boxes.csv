@@ -1,0 +1,5 @@
+Target,Tier,Structure,Chain,Residues,Site,Centre x,Centre y,Centre z,Box (A),PDBQT ok
+CDC7,primary,PDB 6YA7,A,350,centre of the co-crystal ADP,-11.14,9.61,-0.33,22.0,True
+CDKN3,secondary,PDB 1FQ1,A,183,catalytic site at residue 140 (SER140; catalytic cysteine mutated in 1FQ1),-25.190000534057617,60.70000076293945,37.08000183105469,24.0,True
+CCNB2,exploratory,AlphaFold O95067 (v6),A,398,largest buried cavity (345 grid points of 193 cavities),-6.42,16.65,2.76,24.0,True
+POLE2,exploratory,AlphaFold P56282 (v6),A,527,largest buried cavity (651 grid points of 312 cavities),-15.41,8.67,-0.86,24.0,True

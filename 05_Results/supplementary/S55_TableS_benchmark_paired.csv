@@ -1,0 +1,35 @@
+Cohort,Signature,Hub score − signature (%),p
+Training (pooled),Xie 2021 (12 ISGs),+2.6 (-4.2 to +9.8),0.492
+Training (pooled),Paul 2025 (20 biomarkers),-8.9 (-14.0 to -3.9),0.000
+Training (pooled),Xiong 2022 (CD38),-9.0 (-12.8 to -4.9),0.000
+Training (pooled),Liu 2022 (8-gene severity),+1.1 (-3.5 to +5.7),0.622
+Training (pooled),This study: 38 core genes,-14.8 (-18.5 to -11.1),0.000
+Validation 1 · GSE43777,Xie 2021 (12 ISGs),+0.8 (-8.6 to +9.8),0.886
+Validation 1 · GSE43777,Paul 2025 (20 biomarkers),-10.8 (-18.2 to -4.7),0.000
+Validation 1 · GSE43777,Xiong 2022 (CD38),-5.4 (-11.3 to +0.3),0.072
+Validation 1 · GSE43777,Liu 2022 (8-gene severity),+0.6 (-8.9 to +10.7),0.920
+Validation 1 · GSE43777,This study: 38 core genes,-6.6 (-12.0 to -1.8),0.010
+Validation 2 · GSE96656,Xie 2021 (12 ISGs),-19.2 (-35.1 to -6.4),0.000
+Validation 2 · GSE96656,Paul 2025 (20 biomarkers),-19.1 (-34.8 to -6.5),0.002
+Validation 2 · GSE96656,Xiong 2022 (CD38),-19.0 (-34.4 to -6.5),0.000
+Validation 2 · GSE96656,Liu 2022 (8-gene severity),+1.6 (-17.2 to +21.1),0.880
+Validation 2 · GSE96656,This study: 38 core genes,-18.9 (-34.1 to -6.8),0.002
+Validation 3 · GSE38246,Xie 2021 (12 ISGs),-13.0 (-21.1 to -5.7),0.000
+Validation 3 · GSE38246,Paul 2025 (20 biomarkers),-12.3 (-21.6 to -3.1),0.008
+Validation 3 · GSE38246,Liu 2022 (8-gene severity),+16.1 (+0.7 to +32.0),0.038
+Validation 3 · GSE38246,This study: 38 core genes,-14.5 (-22.5 to -7.5),0.000
+Validation 4 · GSE157240,Xie 2021 (12 ISGs),-26.1 (-49.5 to -3.3),0.022
+Validation 4 · GSE157240,Paul 2025 (20 biomarkers),-33.9 (-58.3 to -13.7),0.000
+Validation 4 · GSE157240,Xiong 2022 (CD38),-16.7 (-39.6 to +4.4),0.124
+Validation 4 · GSE157240,Liu 2022 (8-gene severity),-8.1 (-32.4 to +15.4),0.492
+Validation 4 · GSE157240,This study: 38 core genes,-14.7 (-36.3 to +3.8),0.146
+Validation 4b · other viral,Xie 2021 (12 ISGs),+25.2 (+0.1 to +48.6),0.050
+Validation 4b · other viral,Paul 2025 (20 biomarkers),+1.8 (-11.3 to +16.1),0.840
+Validation 4b · other viral,Xiong 2022 (CD38),-5.2 (-17.6 to +6.8),0.378
+Validation 4b · other viral,Liu 2022 (8-gene severity),-15.9 (-30.2 to -3.5),0.004
+Validation 4b · other viral,This study: 38 core genes,-2.9 (-15.8 to +10.8),0.694
+Validation 5 · GSE279208,Xie 2021 (12 ISGs),+2.7 (-2.5 to +10.0),0.454
+Validation 5 · GSE279208,Paul 2025 (20 biomarkers),-5.7 (-17.5 to +1.2),0.398
+Validation 5 · GSE279208,Xiong 2022 (CD38),+1.3 (-1.9 to +6.2),0.718
+Validation 5 · GSE279208,Liu 2022 (8-gene severity),-0.1 (-2.5 to +2.5),1.000
+Validation 5 · GSE279208,This study: 38 core genes,+0.1 (-5.0 to +5.0),1.000

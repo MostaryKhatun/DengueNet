@@ -1,0 +1,29 @@
+Validation,Cohort,Controls,Model,AUC,MCC,Sensitivity,Specificity
+Validation 2,GSE96656,healthy,WideDeep,100.0,1.0,100.0,100.0
+Validation 2,GSE96656,healthy,SVM,100.0,1.0,100.0,100.0
+Validation 2,GSE96656,healthy,MLP,100.0,1.0,100.0,100.0
+Validation 2,GSE96656,healthy,LR,100.0,1.0,100.0,100.0
+Validation 2,GSE96656,healthy,RF,100.0,1.0,100.0,100.0
+Validation 2,GSE96656,healthy,XGBoost,100.0,1.0,100.0,100.0
+Validation 2,GSE96656,healthy,AttMLP,100.0,1.0,100.0,100.0
+Validation 4,GSE157240,healthy,WideDeep,89.6,0.642,92.9,69.2
+Validation 4,GSE157240,healthy,SVM,92.3,0.642,92.9,69.2
+Validation 4,GSE157240,healthy,MLP,95.1,0.63,85.7,76.9
+Validation 4,GSE157240,healthy,LR,89.6,0.642,92.9,69.2
+Validation 4,GSE157240,healthy,RF,85.7,0.294,100.0,15.4
+Validation 4,GSE157240,healthy,XGBoost,85.7,0.445,92.9,46.2
+Validation 4,GSE157240,healthy,AttMLP,92.3,0.71,92.9,76.9
+Validation 4b,GSE157240b,other viral infections,WideDeep,73.7,0.086,92.9,17.4
+Validation 4b,GSE157240b,other viral infections,SVM,69.8,0.086,92.9,17.4
+Validation 4b,GSE157240b,other viral infections,MLP,71.8,0.061,78.6,30.4
+Validation 4b,GSE157240b,other viral infections,LR,68.9,0.108,92.9,20.9
+Validation 4b,GSE157240b,other viral infections,RF,62.4,0.117,100.0,11.3
+Validation 4b,GSE157240b,other viral infections,XGBoost,67.6,0.103,92.9,20.0
+Validation 4b,GSE157240b,other viral infections,AttMLP,68.6,0.086,92.9,17.4
+Validation 5,GSE279208,healthy,WideDeep,100.0,0.843,100.0,80.0
+Validation 5,GSE279208,healthy,SVM,100.0,0.843,100.0,80.0
+Validation 5,GSE279208,healthy,MLP,100.0,0.92,100.0,90.0
+Validation 5,GSE279208,healthy,LR,100.0,0.92,100.0,90.0
+Validation 5,GSE279208,healthy,RF,99.4,0.92,100.0,90.0
+Validation 5,GSE279208,healthy,XGBoost,98.8,0.838,93.8,90.0
+Validation 5,GSE279208,healthy,AttMLP,100.0,0.92,100.0,90.0

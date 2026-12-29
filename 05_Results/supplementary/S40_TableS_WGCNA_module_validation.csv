@@ -1,0 +1,3 @@
+Module,Direction in dengue,Genes in external,Training AUC (%),"External AUC GSE43777 (%, 95% CI)",AUC GSE18090,AUC GSE25001,AUC GSE28405,AUC GSE28991,AUC GSE51808,AUC GSE84331
+blue,up,413/413,76.4,80.5 (72.0–88.4),68.8,69.8,83.3,58.3,85.7,100.0
+red,down,247/247,79.3,88.3 (80.2–94.9),37.5,81.7,76.9,82.6,92.1,14.3
