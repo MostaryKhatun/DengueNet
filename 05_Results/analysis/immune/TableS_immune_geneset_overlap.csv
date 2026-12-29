@@ -1,0 +1,21 @@
+Cell type,Set size,Proliferation/hub genes in set,Hub genes in set,Removed genes
+Gamma Delta T Cells,146,15,-,"AURKB, BIRC5, CENPA, CENPF, H2AX, H2AZ1, HMGB2, MKI67, NUSAP1, PCNA, STMN1, TOP2A, TROAP, TUBB, UBE2C"
+Mast Cells,235,2,-,"MEIS2, SLC7A5"
+Basophils,169,2,-,"E2F8, WRN"
+Platelets,214,2,-,"H2BC12, MAPK14"
+Erythroid-like And Erythroid Precursor Cells,153,1,-,CCNA2
+NK Cells,157,1,-,TGFB1
+B Cells Memory,147,0,-,-
+B Cells Naive,151,0,-,-
+T Helper Cells,148,0,-,-
+Plasma Cells,166,0,-,-
+T Cytotoxic Cells,102,0,-,-
+T Regulatory Cells,117,0,-,-
+Macrophages,204,0,-,-
+Monocytes,176,0,-,-
+Natural Killer T Cells,118,0,-,-
+T Memory Cells,133,0,-,-
+Eosinophils,127,0,-,-
+Neutrophils,151,0,-,-
+Plasmacytoid Dendritic Cells,150,0,-,-
+Dendritic Cells,199,0,-,-
