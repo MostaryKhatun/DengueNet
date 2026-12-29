@@ -1,44 +1,72 @@
 HOW TO CITE
 ===========
 
+Authors
+-------
+Mst. Mostary Khatun, Faruk Hosen, Md Sujon Ahmed, Md Masud Rana, Monir Morshed
+Department of Information and Communication Technology (ICT),
+Mawlana Bhashani Science and Technology University (MBSTU),
+Santosh, Tangail, 1902, Bangladesh
+
+
+Repository
+----------
+M. M. Khatun, F. Hosen, M. S. Ahmed, M. M. Rana, and M. Morshed, "DengueNet: code,
+data and results," version 1.0.0, 2026. [Online].
+Available: https://github.com/MostaryKhatun/DengueNet
+
+@software{denguenet_code_2026,
+  author    = {Khatun, Mst. Mostary and Hosen, Faruk and Ahmed, Md Sujon
+               and Rana, Md Masud and Morshed, Monir},
+  title     = {{DengueNet}: code, data and results},
+  year      = {2026},
+  version   = {1.0.0},
+  url       = {https://github.com/MostaryKhatun/DengueNet}
+}
+
+
 Article
 -------
-[AUTHORS], "DengueNet: An Integrated Bioinformatics, Two-Step Feature Selection and Wide-and-Deep Learning Framework for Host Biomarker Discovery and Drug Target Identification in Dengue Infection," IEEE Access, vol. XX, pp. XXXX-XXXX, 2026,
-doi: 10.1109/ACCESS.XXXX.XXXXXXX.
+The article is not yet published. Once it is, cite the article in preference to the
+repository, and fill in the journal, volume, pages and DOI below.
 
-BibTeX
-------
+M. M. Khatun, F. Hosen, M. S. Ahmed, M. M. Rana, and M. Morshed, "DengueNet: An
+Integrated Bioinformatics, Two-Step Feature Selection and Wide-and-Deep Learning
+Framework for Host Biomarker Discovery and Drug Target Identification in Dengue
+Infection," <journal>, vol. <vol>, pp. <pages>, 2026, doi: <doi>.
+
 @article{denguenet2026,
-  author  = {AUTHORS},
+  author  = {Khatun, Mst. Mostary and Hosen, Faruk and Ahmed, Md Sujon
+             and Rana, Md Masud and Morshed, Monir},
   title   = {{DengueNet}: An Integrated Bioinformatics, Two-Step Feature
              Selection and Wide-and-Deep Learning Framework for Host Biomarker
              Discovery and Drug Target Identification in Dengue Infection},
-  journal = {IEEE Access},
+  journal = {<journal>},
   year    = {2026},
-  volume  = {XX},
-  pages   = {XXXX--XXXX},
-  doi     = {10.1109/ACCESS.XXXX.XXXXXXX}
+  volume  = {<vol>},
+  pages   = {<pages>},
+  doi     = {<doi>}
 }
 
-Software and data
------------------
-[AUTHORS], "DengueNet: code, data and results," Zenodo, 2026,
-doi: 10.5281/zenodo.XXXXXXX.
+Three values to fill in after acceptance: journal, volume and pages, and the DOI.
+The same three go into CITATION.cff, under preferred-citation.
 
-@software{denguenet_code_2026,
-  author    = {AUTHORS},
-  title     = {{DengueNet}: code, data and results},
-  year      = {2026},
-  publisher = {Zenodo},
-  version   = {1.0.0},
-  doi       = {10.5281/zenodo.XXXXXXX},
-  url       = {https://github.com/USERNAME/DengueNet}
-}
 
 Please also cite the primary data
 ---------------------------------
-Training cohorts  : GSE18090, GSE25001, GSE28405, GSE28991, GSE51808, GSE84331
-Withheld cohorts  : GSE43777, GSE96656, GSE157240, GSE38246, GSE40628
+Training cohorts (NCBI GEO)
+    GSE18090, GSE25001, GSE28405, GSE28991, GSE51808, GSE84331
 
-and the tools used: limma, sva/ComBat, SHAP, PyTorch, WGCNA, GSVA, STRING,
-Enrichr, AutoDock Vina, OpenMM, PLIP.
+Withheld cohorts (NCBI GEO)
+    GSE43777, GSE96656, GSE38246, GSE157240, GSE279208
+
+Bangladeshi clinical cohort (Mendeley Data, CC BY 4.0)
+    Thakur and Nasrin, dengue haematology records from several medical
+    institutions in Bangladesh. Cite the deposit as its Mendeley Data record
+    gives it.
+
+
+And the tools used
+------------------
+limma, sva (ComBat), SHAP, XGBoost, PyTorch, clusterProfiler, Enrichr, WGCNA,
+GSVA (ssGSEA), PanglaoDB, STRING, AutoDock Vina, PLIP, OpenMM.
