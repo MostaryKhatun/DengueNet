@@ -1,0 +1,9 @@
+Signature,Training (pooled),Validation 1 · GSE43777,Validation 2 · GSE96656,Validation 3 · GSE38246,Validation 4 · GSE157240,Validation 4b · other viral,Validation 5 · GSE279208
+Genome Med 2022 [6] (8 genes),83.6,75.5,83.9,52.1,79.1,81.6,89.4
+Josyula 2025 [9] (7 hubs),76.7,78.4,51.6,69.2,59.9,35.7,82.5
+Latif 2025 [11] (9 hubs),82.8,94.6,68.1,85.5,69.8,68.9,95.0
+Paul 2025 [8] (20 biomarkers),92.0,98.9,97.8,67.1,99.5,72.0,100.0
+This study: 38 core genes,97.3,99.1,100.0,98.1,76.4,68.9,99.4
+This study: 4 hub genes,82.1,90.9,82.4,85.1,88.5,72.7,98.1
+Xie 2021 [7] (12 hubs),89.9,97.9,78.9,98.0,84.1,67.0,96.9
+Xiong 2022 (CD38),88.4,93.7,100.0,,83.0,72.0,92.5

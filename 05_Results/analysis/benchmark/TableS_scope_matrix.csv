@@ -1,0 +1,16 @@
+,Xie 2021 [7] (12 hubs),Paul 2025 [8] (20 biomarkers),Genome Med 2022 [6] (8 genes),Josyula 2025 [9] (7 hubs),Latif 2025 [11] (9 hubs),Xiong 2022 (CD38),This study
+Cohorts used,?,?,?,?,?,?,11
+Independent external cohorts,?,?,?,?,?,?,5
+Cross-platform integration,?,?,?,?,?,?,yes
+Batch correction,?,?,?,?,?,?,"ComBat, disease preserved"
+Feature selection described,?,?,?,?,?,?,two-stage ANOVA–SHAP
+Deep learning classifier,?,?,?,?,?,?,wide-and-deep with attention
+Febrile / other-viral controls,?,?,?,?,?,?,yes
+Permutation null,?,?,?,?,?,?,yes
+Co-expression modules,?,?,?,?,?,?,WGCNA
+Immune deconvolution,?,?,?,?,?,?,ssGSEA
+"Regulatory network (TF, miRNA)",?,?,?,?,?,?,ENCODE + TF–miRNA
+Clinical cohort validation,?,?,?,?,?,?,"1,268 patients"
+Molecular docking,?,?,?,?,?,?,AutoDock Vina
+Molecular dynamics,?,?,?,?,?,?,"OpenMM, 5 systems, 10 ns"
+Code and data released,?,?,?,?,?,?,yes

@@ -1,0 +1,49 @@
+Cohort,Signature,This study: 38 core genes − signature (%),p
+Training (pooled),Xie 2021 [7] (12 hubs),+17.5 (+12.6 to +22.9),0.000
+Training (pooled),Paul 2025 [8] (20 biomarkers),+6.0 (+3.1 to +9.0),0.000
+Training (pooled),Genome Med 2022 [6] (8 genes),+16.0 (+11.8 to +20.4),0.000
+Training (pooled),Josyula 2025 [9] (7 hubs),+20.9 (+15.6 to +26.6),0.000
+Training (pooled),Latif 2025 [11] (9 hubs),+11.5 (+8.1 to +14.8),0.000
+Training (pooled),Xiong 2022 (CD38),+5.8 (+3.0 to +8.3),0.000
+Training (pooled),This study: 4 hub genes,+14.9 (+11.2 to +18.6),0.000
+Validation 1 · GSE43777,Xie 2021 [7] (12 hubs),+7.5 (+2.1 to +14.0),0.006
+Validation 1 · GSE43777,Paul 2025 [8] (20 biomarkers),-4.5 (-9.5 to -0.2),0.046
+Validation 1 · GSE43777,Genome Med 2022 [6] (8 genes),+7.4 (-1.1 to +17.1),0.098
+Validation 1 · GSE43777,Josyula 2025 [9] (7 hubs),+14.7 (+4.3 to +26.7),0.006
+Validation 1 · GSE43777,Latif 2025 [11] (9 hubs),+1.9 (-4.4 to +7.6),0.530
+Validation 1 · GSE43777,Xiong 2022 (CD38),+1.1 (-0.1 to +2.8),0.064
+Validation 1 · GSE43777,This study: 4 hub genes,+6.7 (+1.2 to +12.7),0.022
+Validation 2 · GSE96656,Xie 2021 [7] (12 hubs),+0.0 (+0.0 to +0.0),1.000
+Validation 2 · GSE96656,Paul 2025 [8] (20 biomarkers),+0.0 (+0.0 to +0.0),1.000
+Validation 2 · GSE96656,Genome Med 2022 [6] (8 genes),+20.0 (+6.1 to +38.0),0.000
+Validation 2 · GSE96656,Josyula 2025 [9] (7 hubs),+52.0 (+33.7 to +72.0),0.000
+Validation 2 · GSE96656,Latif 2025 [11] (9 hubs),+28.7 (+13.3 to +45.2),0.000
+Validation 2 · GSE96656,Xiong 2022 (CD38),+0.0 (+0.0 to +0.0),1.000
+Validation 2 · GSE96656,This study: 4 hub genes,+19.1 (+6.5 to +34.4),0.000
+Validation 3 · GSE38246,Xie 2021 [7] (12 hubs),+1.1 (-1.1 to +3.8),0.388
+Validation 3 · GSE38246,Paul 2025 [8] (20 biomarkers),+1.9 (-2.3 to +6.8),0.422
+Validation 3 · GSE38246,Genome Med 2022 [6] (8 genes),+30.9 (+14.8 to +46.8),0.000
+Validation 3 · GSE38246,Josyula 2025 [9] (7 hubs),+27.9 (+10.7 to +47.7),0.002
+Validation 3 · GSE38246,Latif 2025 [11] (9 hubs),+9.8 (+4.3 to +16.0),0.000
+Validation 3 · GSE38246,This study: 4 hub genes,+14.4 (+7.4 to +22.7),0.000
+Validation 4 · GSE157240,Xie 2021 [7] (12 hubs),-11.2 (-28.6 to +5.5),0.152
+Validation 4 · GSE157240,Paul 2025 [8] (20 biomarkers),-18.9 (-38.5 to -1.6),0.030
+Validation 4 · GSE157240,Genome Med 2022 [6] (8 genes),+6.9 (-19.2 to +32.4),0.574
+Validation 4 · GSE157240,Josyula 2025 [9] (7 hubs),+7.1 (-16.5 to +32.4),0.600
+Validation 4 · GSE157240,Latif 2025 [11] (9 hubs),+4.6 (-19.2 to +29.1),0.712
+Validation 4 · GSE157240,Xiong 2022 (CD38),-2.5 (-14.3 to +7.1),0.686
+Validation 4 · GSE157240,This study: 4 hub genes,+15.2 (-3.3 to +38.5),0.126
+Validation 4b · other viral,Xie 2021 [7] (12 hubs),+27.8 (+8.5 to +45.9),0.002
+Validation 4b · other viral,Paul 2025 [8] (20 biomarkers),+4.8 (-7.6 to +17.1),0.436
+Validation 4b · other viral,Genome Med 2022 [6] (8 genes),-13.7 (-32.1 to +3.5),0.130
+Validation 4b · other viral,Josyula 2025 [9] (7 hubs),+29.9 (+12.0 to +48.0),0.002
+Validation 4b · other viral,Latif 2025 [11] (9 hubs),+0.2 (-16.9 to +16.2),0.964
+Validation 4b · other viral,Xiong 2022 (CD38),-2.4 (-10.9 to +5.1),0.608
+Validation 4b · other viral,This study: 4 hub genes,+2.8 (-9.8 to +16.8),0.688
+Validation 5 · GSE279208,Xie 2021 [7] (12 hubs),+2.6 (+0.0 to +9.4),0.396
+Validation 5 · GSE279208,Paul 2025 [8] (20 biomarkers),-5.4 (-18.8 to +2.5),0.728
+Validation 5 · GSE279208,Genome Med 2022 [6] (8 genes),+0.0 (-5.0 to +4.4),1.000
+Validation 5 · GSE279208,Josyula 2025 [9] (7 hubs),+4.6 (-13.1 to +21.9),0.642
+Validation 5 · GSE279208,Latif 2025 [11] (9 hubs),-2.0 (-15.0 to +7.5),0.942
+Validation 5 · GSE279208,Xiong 2022 (CD38),+1.2 (+0.0 to +5.6),0.834
+Validation 5 · GSE279208,This study: 4 hub genes,-0.1 (-5.6 to +5.0),1.000

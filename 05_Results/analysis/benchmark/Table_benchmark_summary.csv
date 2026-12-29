@@ -1,0 +1,17 @@
+Signature,Regime,Mean (independent),Minimum (independent),Median (independent),Mean (coverage-guarded),Min (coverage-guarded),Other-viral AUC,Cohorts counted,Best in N cohorts
+Xiong 2022 (CD38),A: training-free score,88.2,72.0,92.5,88.2,72.0,72.0,5,0
+This study: 38 core genes,A: training-free score,89.2,69.4,94.3,87.8,69.4,69.4,5,1
+Latif 2025 [11] (9 hubs),A: training-free score,81.9,69.1,81.2,80.9,69.1,69.1,5,0
+This study: 4 hub genes,A: training-free score,79.6,65.9,81.6,79.6,65.9,66.6,6,0
+Genome Med 2022 [6] (8 genes),A: training-free score,80.5,65.8,81.1,83.4,73.6,82.6,5,1
+Paul 2025 [8] (20 biomarkers),A: training-free score,92.9,64.6,99.2,92.6,64.6,64.6,5,3
+Xie 2021 [7] (12 hubs),A: training-free score,84.6,42.0,91.5,84.6,42.0,42.0,6,0
+Josyula 2025 [9] (7 hubs),A: training-free score,66.5,39.6,71.4,66.0,39.6,39.6,5,0
+This study: 4 hub genes,B: common classifier,86.3,72.7,86.8,86.3,72.7,72.7,6,0
+Xiong 2022 (CD38),B: common classifier,88.2,72.0,92.5,88.2,72.0,72.0,5,0
+This study: 38 core genes,B: common classifier,90.3,68.9,98.6,88.8,68.9,68.9,5,2
+Latif 2025 [11] (9 hubs),B: common classifier,80.3,68.1,77.6,79.3,68.1,68.9,5,0
+Paul 2025 [8] (20 biomarkers),B: common classifier,89.2,67.1,98.4,93.6,72.0,72.0,5,2
+Xie 2021 [7] (12 hubs),B: common classifier,87.1,67.0,90.5,87.1,67.0,67.0,6,0
+Genome Med 2022 [6] (8 genes),B: common classifier,76.9,52.1,80.4,81.9,75.5,81.6,5,1
+Josyula 2025 [9] (7 hubs),B: common classifier,62.9,35.7,64.6,61.6,35.7,35.7,5,0

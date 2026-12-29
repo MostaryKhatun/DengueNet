@@ -1,0 +1,57 @@
+Cohort,Signature,Genes,Measured,Coverage,Counts
+Training (pooled),Xie 2021 [7] (12 hubs),12,11,0.917,True
+Training (pooled),Paul 2025 [8] (20 biomarkers),20,15,0.75,True
+Training (pooled),Genome Med 2022 [6] (8 genes),8,7,0.875,True
+Training (pooled),Josyula 2025 [9] (7 hubs),7,6,0.857,True
+Training (pooled),Latif 2025 [11] (9 hubs),9,6,0.667,True
+Training (pooled),Xiong 2022 (CD38),1,1,1.0,True
+Training (pooled),This study: 4 hub genes,4,4,1.0,True
+Training (pooled),This study: 38 core genes,38,38,1.0,True
+Validation 1 · GSE43777,Xie 2021 [7] (12 hubs),12,11,0.917,True
+Validation 1 · GSE43777,Paul 2025 [8] (20 biomarkers),20,15,0.75,True
+Validation 1 · GSE43777,Genome Med 2022 [6] (8 genes),8,7,0.875,True
+Validation 1 · GSE43777,Josyula 2025 [9] (7 hubs),7,6,0.857,True
+Validation 1 · GSE43777,Latif 2025 [11] (9 hubs),9,6,0.667,True
+Validation 1 · GSE43777,Xiong 2022 (CD38),1,1,1.0,True
+Validation 1 · GSE43777,This study: 4 hub genes,4,4,1.0,True
+Validation 1 · GSE43777,This study: 38 core genes,38,38,1.0,True
+Validation 2 · GSE96656,Xie 2021 [7] (12 hubs),12,9,0.75,True
+Validation 2 · GSE96656,Paul 2025 [8] (20 biomarkers),20,11,0.55,True
+Validation 2 · GSE96656,Genome Med 2022 [6] (8 genes),8,7,0.875,True
+Validation 2 · GSE96656,Josyula 2025 [9] (7 hubs),7,5,0.714,True
+Validation 2 · GSE96656,Latif 2025 [11] (9 hubs),9,5,0.556,True
+Validation 2 · GSE96656,Xiong 2022 (CD38),1,1,1.0,True
+Validation 2 · GSE96656,This study: 4 hub genes,4,4,1.0,True
+Validation 2 · GSE96656,This study: 38 core genes,38,33,0.868,True
+Validation 3 · GSE38246,Xie 2021 [7] (12 hubs),12,7,0.583,True
+Validation 3 · GSE38246,Paul 2025 [8] (20 biomarkers),20,4,0.2,False
+Validation 3 · GSE38246,Genome Med 2022 [6] (8 genes),8,3,0.375,False
+Validation 3 · GSE38246,Josyula 2025 [9] (7 hubs),7,1,0.143,False
+Validation 3 · GSE38246,Latif 2025 [11] (9 hubs),9,4,0.444,False
+Validation 3 · GSE38246,Xiong 2022 (CD38),1,0,0.0,False
+Validation 3 · GSE38246,This study: 4 hub genes,4,2,0.5,True
+Validation 3 · GSE38246,This study: 38 core genes,38,6,0.158,False
+Validation 4 · GSE157240,Xie 2021 [7] (12 hubs),12,11,0.917,True
+Validation 4 · GSE157240,Paul 2025 [8] (20 biomarkers),20,15,0.75,True
+Validation 4 · GSE157240,Genome Med 2022 [6] (8 genes),8,6,0.75,True
+Validation 4 · GSE157240,Josyula 2025 [9] (7 hubs),7,6,0.857,True
+Validation 4 · GSE157240,Latif 2025 [11] (9 hubs),9,6,0.667,True
+Validation 4 · GSE157240,Xiong 2022 (CD38),1,1,1.0,True
+Validation 4 · GSE157240,This study: 4 hub genes,4,4,1.0,True
+Validation 4 · GSE157240,This study: 38 core genes,38,37,0.974,True
+Validation 4b · other viral,Xie 2021 [7] (12 hubs),12,11,0.917,True
+Validation 4b · other viral,Paul 2025 [8] (20 biomarkers),20,15,0.75,True
+Validation 4b · other viral,Genome Med 2022 [6] (8 genes),8,6,0.75,True
+Validation 4b · other viral,Josyula 2025 [9] (7 hubs),7,6,0.857,True
+Validation 4b · other viral,Latif 2025 [11] (9 hubs),9,6,0.667,True
+Validation 4b · other viral,Xiong 2022 (CD38),1,1,1.0,True
+Validation 4b · other viral,This study: 4 hub genes,4,4,1.0,True
+Validation 4b · other viral,This study: 38 core genes,38,37,0.974,True
+Validation 5 · GSE279208,Xie 2021 [7] (12 hubs),12,11,0.917,True
+Validation 5 · GSE279208,Paul 2025 [8] (20 biomarkers),20,15,0.75,True
+Validation 5 · GSE279208,Genome Med 2022 [6] (8 genes),8,7,0.875,True
+Validation 5 · GSE279208,Josyula 2025 [9] (7 hubs),7,6,0.857,True
+Validation 5 · GSE279208,Latif 2025 [11] (9 hubs),9,6,0.667,True
+Validation 5 · GSE279208,Xiong 2022 (CD38),1,1,1.0,True
+Validation 5 · GSE279208,This study: 4 hub genes,4,4,1.0,True
+Validation 5 · GSE279208,This study: 38 core genes,38,38,1.0,True
