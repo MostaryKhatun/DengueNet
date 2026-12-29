@@ -6,23 +6,53 @@ title: >-
 message: If you use this software or data, please cite the article below.
 type: software
 authors:
-  - family-names: FIRST-AUTHOR-SURNAME
-    given-names: FIRST-AUTHOR-GIVEN-NAMES
+  - family-names: Khatun
+    given-names: Mst. Mostary
     affiliation: >-
       Department of Biotechnology and Genetic Engineering, Mawlana Bhashani
       Science and Technology University, Santosh, Tangail-1902, Bangladesh
-    orcid: https://orcid.org/0000-0000-0000-0000
-repository-code: https://github.com/USERNAME/DengueNet
+  - family-names: Hosen
+    given-names: Faruk
+    affiliation: >-
+      Department of Biotechnology and Genetic Engineering, Mawlana Bhashani
+      Science and Technology University, Santosh, Tangail-1902, Bangladesh
+  - family-names: Ahmed
+    given-names: Md Sujon
+    affiliation: >-
+      Department of Biotechnology and Genetic Engineering, Mawlana Bhashani
+      Science and Technology University, Santosh, Tangail-1902, Bangladesh
+  - family-names: Rana
+    given-names: Md Masud
+    affiliation: >-
+      Department of Biotechnology and Genetic Engineering, Mawlana Bhashani
+      Science and Technology University, Santosh, Tangail-1902, Bangladesh
+  - family-names: Morshed
+    given-names: Monir
+    affiliation: >-
+      Department of Biotechnology and Genetic Engineering, Mawlana Bhashani
+      Science and Technology University, Santosh, Tangail-1902, Bangladesh
+repository-code: https://github.com/MostaryKhatun/DengueNet
+url: https://github.com/MostaryKhatun/DengueNet
+abstract: >-
+  Eleven public dengue blood transcriptome cohorts are integrated, a two-step
+  ANOVA-SHAP feature selection is coupled to a wide-and-deep neural classifier,
+  and the resulting 38-gene core set is carried through differential expression,
+  network, enrichment, co-expression and immune-deconvolution analysis, an
+  independent Bangladeshi clinical cohort, virtual screening and molecular
+  dynamics.
 license: MIT
-license-url: https://github.com/USERNAME/DengueNet/blob/main/LICENSE
+license-url: https://github.com/MostaryKhatun/DengueNet/blob/main/LICENSE
 version: 1.0.0
-date-released: 2026-12-16
+date-released: '2026-12-30'
 keywords:
   - dengue
   - transcriptomics
+  - batch correction
   - feature selection
-  - deep learning
+  - SHAP
+  - wide-and-deep learning
   - biomarker discovery
+  - hub genes
   - molecular docking
   - molecular dynamics
 preferred-citation:
@@ -32,8 +62,19 @@ preferred-citation:
     Wide-and-Deep Learning Framework for Host Biomarker Discovery and Drug
     Target Identification in Dengue Infection
   authors:
-    - family-names: FIRST-AUTHOR-SURNAME
-      given-names: FIRST-AUTHOR-GIVEN-NAMES
-  journal: IEEE Access
+    - family-names: Khatun
+      given-names: Mst. Mostary
+    - family-names: Hosen
+      given-names: Faruk
+    - family-names: Ahmed
+      given-names: Md Sujon
+    - family-names: Rana
+      given-names: Md Masud
+    - family-names: Morshed
+      given-names: Monir
   year: 2026
-  doi: 10.1109/ACCESS.XXXX.XXXXXXX
+# Add these three lines under preferred-citation once the article is accepted,
+# and add an orcid line under each author who has an ORCID iD:
+#   journal: <journal name>
+#   doi: <DOI>
+#   volume: <volume>
