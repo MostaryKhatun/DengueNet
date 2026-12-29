@@ -1,0 +1,88 @@
+REMARK   1 CREATED WITH MDTraj 1.11.2, 2026-12-13
+CRYST1   88.135   88.135   88.135  90.00  90.00  90.00 P 1           1 
+ATOM   5553  P1x UNK B   1      79.274  14.034  89.591  1.00  0.00           P  
+ATOM   5554  O1x UNK B   1      79.395  15.327  88.906  1.00  0.00           O  
+ATOM   5555  O2x UNK B   1      80.625  13.615  90.285  1.00  0.00           O  
+ATOM   5556  O3x UNK B   1      78.347  14.176  90.834  1.00  0.00           O  
+ATOM   5557  P2x UNK B   1      79.248  12.519  87.329  1.00  0.00           P  
+ATOM   5558  O4x UNK B   1      79.957  13.563  86.665  1.00  0.00           O  
+ATOM   5559  O5x UNK B   1      77.908  12.143  86.635  1.00  0.00           O  
+ATOM   5560  O6x UNK B   1      78.851  12.725  88.832  1.00  0.00           O  
+ATOM   5561  O7x UNK B   1      79.891  11.086  87.246  1.00  0.00           O  
+ATOM   5562  C1x UNK B   1      81.338  10.992  87.409  1.00  0.00           C  
+ATOM   5563  C2x UNK B   1      81.947   9.576  87.477  1.00  0.00           C  
+ATOM   5564  O8x UNK B   1      81.475   9.001  88.715  1.00  0.00           O  
+ATOM   5565  C3x UNK B   1      81.451   8.689  86.361  1.00  0.00           C  
+ATOM   5566  O9x UNK B   1      82.085   8.866  85.077  1.00  0.00           O  
+ATOM   5567  C4x UNK B   1      81.604   7.285  86.923  1.00  0.00           C  
+ATOM   5568 O10x UNK B   1      82.935   6.813  86.872  1.00  0.00           O  
+ATOM   5569  C5x UNK B   1      81.199   7.520  88.411  1.00  0.00           C  
+ATOM   5570  N1x UNK B   1      79.787   7.282  88.622  1.00  0.00           N  
+ATOM   5571  C6x UNK B   1      78.762   8.130  89.059  1.00  0.00           C  
+ATOM   5572  N2x UNK B   1      77.577   7.477  89.290  1.00  0.00           N  
+ATOM   5573  C7x UNK B   1      77.936   6.185  88.979  1.00  0.00           C  
+ATOM   5574  C8x UNK B   1      77.106   4.957  89.039  1.00  0.00           C  
+ATOM   5575  N3x UNK B   1      75.879   4.927  89.476  1.00  0.00           N  
+ATOM   5576  N4x UNK B   1      77.609   3.781  88.656  1.00  0.00           N  
+ATOM   5577  C9x UNK B   1      78.829   3.806  88.151  1.00  0.00           C  
+ATOM   5578  N5x UNK B   1      79.695   4.876  88.116  1.00  0.00           N  
+ATOM   5579 C10x UNK B   1      79.190   6.055  88.549  1.00  0.00           C  
+ATOM   5580  H1x UNK B   1      80.657  14.320  90.955  1.00  0.00           H  
+ATOM   5581  H2x UNK B   1      77.556  14.213  90.270  1.00  0.00           H  
+ATOM   5582  H3x UNK B   1      78.290  11.517  85.996  1.00  0.00           H  
+ATOM   5583  H4x UNK B   1      81.818  11.562  86.604  1.00  0.00           H  
+ATOM   5584  H5x UNK B   1      81.618  11.639  88.249  1.00  0.00           H  
+ATOM   5585  H6x UNK B   1      83.042   9.520  87.439  1.00  0.00           H  
+ATOM   5586  H7x UNK B   1      80.371   8.846  86.250  1.00  0.00           H  
+ATOM   5587  H8x UNK B   1      82.040   8.023  84.594  1.00  0.00           H  
+ATOM   5588  H9x UNK B   1      80.928   6.663  86.325  1.00  0.00           H  
+ATOM   5589 H10x UNK B   1      83.094   6.555  85.947  1.00  0.00           H  
+ATOM   5590 H11x UNK B   1      81.687   6.894  89.167  1.00  0.00           H  
+ATOM   5591 H12x UNK B   1      78.857   9.193  89.239  1.00  0.00           H  
+ATOM   5592 H13x UNK B   1      75.469   4.005  89.559  1.00  0.00           H  
+ATOM   5593 H14x UNK B   1      75.621   5.682  90.099  1.00  0.00           H  
+ATOM   5594 H15x UNK B   1      79.319   2.860  87.933  1.00  0.00           H  
+TER    5595      UNK B   1
+CONECT    1    2    3    4    8
+CONECT    2    1
+CONECT    3    1   28
+CONECT    4    1   29
+CONECT    5    6    7    8    9
+CONECT    6    5
+CONECT    7    5   30
+CONECT    8    1    5
+CONECT    9    5   10
+CONECT   10    9   11   31   32
+CONECT   11   10   12   13   33
+CONECT   12   11   17
+CONECT   13   11   14   15   34
+CONECT   14   13   35
+CONECT   15   13   16   17   36
+CONECT   16   15   37
+CONECT   17   12   15   18   38
+CONECT   18   17   19   27
+CONECT   19   18   20   39
+CONECT   20   19   21
+CONECT   21   20   22   27
+CONECT   22   21   23   24
+CONECT   23   22   40   41
+CONECT   24   22   25
+CONECT   25   24   26   42
+CONECT   26   25   27
+CONECT   27   18   21   26
+CONECT   28    3
+CONECT   29    4
+CONECT   30    7
+CONECT   31   10
+CONECT   32   10
+CONECT   33   11
+CONECT   34   13
+CONECT   35   14
+CONECT   36   15
+CONECT   37   16
+CONECT   38   17
+CONECT   39   19
+CONECT   40   23
+CONECT   41   23
+CONECT   42   25
+END
